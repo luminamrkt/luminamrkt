@@ -169,26 +169,6 @@ graph LR
 
 ---
 
-## ⚠️ PERINGATAN & KEBIJAKAN
-
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  ⚠️  LUMINA MARKET TIDAK PERNAH MEMINTA:                    │
-│                                                             │
-│  ✗  Password akun MLBB Anda                                 │
-│  ✗  OTP / Kode verifikasi apapun                            │
-│  ✗  Transfer sebelum deal disepakati                        │
-│                                                             │
-│  ✦  Selalu transaksi melalui admin resmi kami!              │
-└─────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
 <div align="center">
 
 ## ✦ LUMINA MARKET ✦
