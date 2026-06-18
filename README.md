@@ -40,25 +40,6 @@ Lumina Market adalah marketplace eksklusif untuk para pecinta **Mobile Legends: 
 
 ---
 
-## 🌌 APA YANG KAMI JUAL?
-
-<div align="center">
-
-| 🎮 Kategori | 💜 Detail | ✦ Harga Mulai |
-|:---:|:---:|:---:|
-| **Akun Mobile Legends** | Berbintang, full skin, rank Mythic/Mythical Glory | Rp 50.000 |
-| **Diamond MLBB** | Top-up langsung, aman & instan | Rp 15.000 |
-| **Skin Hero** | Limited, Epic, Special, Collector | Nego |
-| **Hero Bundle** | Paket hero lengkap, siap main | Rp 30.000 |
-| **Ticket & Starlight** | Starlight Member, Ticket Event | Rp 20.000 |
-| **Jasa Boost Rank** | Dari Epic ke Mythic, garansi naik | Rp 75.000 |
-| **Emblem Maxed** | Emblem full level siap tempur | Rp 25.000 |
-| **Account Rental** | Sewa akun sementara, legal & aman | Rp 10.000/hari |
-
-</div>
-
----
-
 ## 🔮 MENGAPA MEMILIH LUMINA MARKET?
 
 ```python
